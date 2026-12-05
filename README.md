@@ -31,7 +31,7 @@ Kivo is a chart-reading and market strategy game. Read a live chart, call **High
 Kivo uses virtual chips only: they have no cash value and can never be withdrawn. Nothing here is investment advice.
 
 **Sandbox build.** This is an early test version, not the finished game: store purchases are free test purchases, and
-the other players you can switch on in the chart toolbar are simulated (labelled "SANDBOX · simulated players") until
+the other players on the chart are simulated (labelled "SANDBOX · simulated players", hide them in the chart toolbar) until
 real multiplayer arrives.
 
 This repository holds the published web build. It updates automatically with every new Kivo release.
